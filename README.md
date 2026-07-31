@@ -1,64 +1,32 @@
-\# ProjectFlow
+# ProjectFlow
 
+Enterprise Project & Task Management System built using:
 
+- Angular
+- Spring Boot
+- PostgreSQL
+- JWT Authentication
+- Docker
 
-Enterprise Project \& Task Management System built using:
+## Features
 
+- Authentication
+- Project Management
+- Task Management
+- Dashboard
+- Role-Based Access Control
 
+## Tech Stack
 
-\- Angular
+### Frontend
+- Angular
 
-\- Spring Boot
+### Backend
+- Spring Boot
 
-\- PostgreSQL
+### Database
+- PostgreSQL
 
-\- JWT Authentication
-
-\- Docker
-
-
-
-\## Features
-
-
-
-\- Authentication
-
-\- Project Management
-
-\- Task Management
-
-\- Dashboard
-
-\- Role-Based Access Control
-
-
-
-\## Tech Stack
-
-
-
-Frontend
-
-\- Angular
-
-
-
-Backend
-
-\- Spring Boot
-
-
-
-Database
-
-\- PostgreSQL
-
-
-
-Deployment
-
-\- Vercel
-
-\- Render
-
+### Deployment
+- Vercel
+- Render
